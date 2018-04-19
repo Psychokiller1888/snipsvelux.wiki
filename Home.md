@@ -15,7 +15,7 @@ Just be aware that following this guide will void any warranty on your Velux rem
 
 ## Summary
 
-[01. Shopping list](https://github.com/Psychokiller1888/snipsvelux/wiki/01.-Shopping-list)
-[02. Hardware hack](https://github.com/Psychokiller1888/snipsvelux/wiki/02.-Hardware-hack)
-[03. Programming](https://github.com/Psychokiller1888/snipsvelux/wiki/03.-Programming)
-[04. Conclusions](https://github.com/Psychokiller1888/snipsvelux/wiki/04.-Conclusions)
+* [01. Shopping list](https://github.com/Psychokiller1888/snipsvelux/wiki/01.-Shopping-list)
+* [02. Hardware hack](https://github.com/Psychokiller1888/snipsvelux/wiki/02.-Hardware-hack)
+* [03. Programming](https://github.com/Psychokiller1888/snipsvelux/wiki/03.-Programming)
+* [04. Conclusions](https://github.com/Psychokiller1888/snipsvelux/wiki/04.-Conclusions)
