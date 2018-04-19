@@ -2,7 +2,7 @@
 
 Howdy! Bored to run after your Velux remote controller because you can’t remember where you left it? Or maybe you simply would love to be able to use your voice to control them? You’re at the right place for that! Today we are going to review the entire process to implement Snips on your Velux.
 
-This is the goal of this guide (yeah, just to tease you…): https://www.youtube.com/watch?v=ukkOLqcm2CY
+This is the goal of this guide (yeah, just to tease you…): [Youtube teaser](https://www.youtube.com/watch?v=ukkOLqcm2CY)
 
 
 ## Disclaimer
