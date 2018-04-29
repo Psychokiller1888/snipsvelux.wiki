@@ -19,3 +19,4 @@ Just be aware that following this guide will void any warranty on your Velux rem
 * [02. Hardware hack](https://github.com/Psychokiller1888/snipsvelux/wiki/02.-Hardware-hack)
 * [03. Programming](https://github.com/Psychokiller1888/snipsvelux/wiki/03.-Programming)
 * [04. Conclusions](https://github.com/Psychokiller1888/snipsvelux/wiki/04.-Conclusions)
+* [05. Update](https://github.com/Psychokiller1888/snipsvelux/wiki/05.-Updates)
